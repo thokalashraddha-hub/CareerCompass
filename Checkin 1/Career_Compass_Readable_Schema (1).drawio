@@ -1,0 +1,408 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="shraddha-career-compass-db" name="Readable Database Schema">
+    <mxGraphModel dx="3679" dy="2007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=26;fontStyle=1;" value="Career Compass : Database Schema" vertex="1">
+          <mxGeometry height="42" width="1300" x="600" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;" value="PK = Primary Key   |   FK = Foreign Key   |   1 → many = one record on the left can relate to many records on the right" vertex="1">
+          <mxGeometry height="30" width="1450" x="520" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="138" width="300" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="4" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="EducationLevel" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="4" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores education stages such as High School, Undergraduate, and Graduate." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="4" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  EducationLevelID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="4" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="LevelName : VARCHAR(50)" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="138" width="300" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="9" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="Major" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="9" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores available academic majors such as Computer Science or Business." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="9" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  MajorID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="9" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="MajorName : VARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="242" width="330" x="80" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="14" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="UserProfile" vertex="1">
+          <mxGeometry height="38" width="330" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores the main profile information entered by each app user." vertex="1">
+          <mxGeometry height="48" width="330" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  UserID : INT" vertex="1">
+          <mxGeometry height="26" width="330" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Name : VARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="330" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Age : INT" vertex="1">
+          <mxGeometry height="26" width="330" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  EducationLevelID : INT" vertex="1">
+          <mxGeometry height="26" width="330" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  MajorID : INT" vertex="1">
+          <mxGeometry height="26" width="330" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="14" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="StudyTime : INT" vertex="1">
+          <mxGeometry height="26" width="330" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="138" width="300" x="500" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="23" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="Interest" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="23" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Master list of interests such as Data, Technology, Design, or Finance." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="23" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  InterestID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="23" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="InterestName : VARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="138" width="300" x="500" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="28" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="UserInterest" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="28" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Linking table that connects users with one or more interests." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="28" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  UserID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="28" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  InterestID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="138" width="300" x="900" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="33" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="Skill" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="33" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Master list of skills such as Python, SQL, Excel, Java, or Statistics." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="33" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  SkillID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="33" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="SkillName : VARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="164" width="300" x="900" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="38" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="UserSkill" vertex="1">
+          <mxGeometry height="38" width="300" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="38" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores the skills a user already has and their current level." vertex="1">
+          <mxGeometry height="48" width="300" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="38" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  UserID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="38" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  SkillID : INT" vertex="1">
+          <mxGeometry height="26" width="300" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="43" parent="38" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="SkillLevel : VARCHAR(50)" vertex="1">
+          <mxGeometry height="26" width="300" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="44" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="242" width="380" x="1320" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="44" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="CareerRecommendation" vertex="1">
+          <mxGeometry height="38" width="380" as="geometry" />
+        </mxCell>
+        <mxCell id="46" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores careers recommended to a user and why the recommendation was made." vertex="1">
+          <mxGeometry height="48" width="380" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="47" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  RecommendationID : INT" vertex="1">
+          <mxGeometry height="26" width="380" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="48" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  UserID : INT" vertex="1">
+          <mxGeometry height="26" width="380" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="49" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  CareerID : INT" vertex="1">
+          <mxGeometry height="26" width="380" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="50" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="MatchScore : DECIMAL(5,2)" vertex="1">
+          <mxGeometry height="26" width="380" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="51" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Reason : VARCHAR(255)" vertex="1">
+          <mxGeometry height="26" width="380" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="52" parent="44" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="CreatedAt : DATETIME" vertex="1">
+          <mxGeometry height="26" width="380" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="53" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="164" width="340" x="1320" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="54" parent="53" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="Career" vertex="1">
+          <mxGeometry height="38" width="340" as="geometry" />
+        </mxCell>
+        <mxCell id="55" parent="53" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores each career path offered by the app." vertex="1">
+          <mxGeometry height="48" width="340" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="56" parent="53" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  CareerID : INT" vertex="1">
+          <mxGeometry height="26" width="340" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="57" parent="53" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="CareerName : VARCHAR(100)" vertex="1">
+          <mxGeometry height="26" width="340" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="58" parent="53" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="CareerDescription : VARCHAR(255)" vertex="1">
+          <mxGeometry height="26" width="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="59" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="190" width="340" x="1320" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="60" parent="59" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="CareerSkill" vertex="1">
+          <mxGeometry height="38" width="340" as="geometry" />
+        </mxCell>
+        <mxCell id="61" parent="59" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Links careers with the skills required for those careers." vertex="1">
+          <mxGeometry height="48" width="340" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="62" parent="59" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  CareerID : INT" vertex="1">
+          <mxGeometry height="26" width="340" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="63" parent="59" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  SkillID : INT" vertex="1">
+          <mxGeometry height="26" width="340" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="64" parent="59" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="RequiredLevel : VARCHAR(50)" vertex="1">
+          <mxGeometry height="26" width="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="65" parent="59" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Importance : VARCHAR(30)" vertex="1">
+          <mxGeometry height="26" width="340" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="66" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="190" width="360" x="1800" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="67" parent="66" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="LearningRoadmap" vertex="1">
+          <mxGeometry height="38" width="360" as="geometry" />
+        </mxCell>
+        <mxCell id="68" parent="66" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores a learning roadmap for a career." vertex="1">
+          <mxGeometry height="48" width="360" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="69" parent="66" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  RoadmapID : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="70" parent="66" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  CareerID : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="71" parent="66" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Title : VARCHAR(150)" vertex="1">
+          <mxGeometry height="26" width="360" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="72" parent="66" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Description : VARCHAR(255)" vertex="1">
+          <mxGeometry height="26" width="360" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="73" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="242" width="360" x="1800" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="74" parent="73" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="RoadmapStep" vertex="1">
+          <mxGeometry height="38" width="360" as="geometry" />
+        </mxCell>
+        <mxCell id="75" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Stores the ordered learning steps inside a roadmap." vertex="1">
+          <mxGeometry height="48" width="360" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="76" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK  StepID : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="77" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  RoadmapID : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="78" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="FK  SkillID : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="79" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="StepNumber : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="80" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="StepTitle : VARCHAR(150)" vertex="1">
+          <mxGeometry height="26" width="360" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="81" parent="73" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="EstimatedHours : INT" vertex="1">
+          <mxGeometry height="26" width="360" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="82" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=1;arcSize=8;strokeWidth=1.5;collapsible=0;whiteSpace=wrap;fontSize=15;fontStyle=1;" value="" vertex="1">
+          <mxGeometry height="190" width="390" x="1800" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="83" parent="82" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=15;" value="UserRoadmapProgress" vertex="1">
+          <mxGeometry height="38" width="390" as="geometry" />
+        </mxCell>
+        <mxCell id="84" parent="82" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fontSize=11;fontStyle=2;whiteSpace=wrap;strokeColor=none;fillColor=none;" value="Tracks which roadmap steps a user has started or completed." vertex="1">
+          <mxGeometry height="48" width="390" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="85" parent="82" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  UserID : INT" vertex="1">
+          <mxGeometry height="26" width="390" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="86" parent="82" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="PK/FK  StepID : INT" vertex="1">
+          <mxGeometry height="26" width="390" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="87" parent="82" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="Status : VARCHAR(30)" vertex="1">
+          <mxGeometry height="26" width="390" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="88" parent="82" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=9;fontSize=12;strokeColor=none;fillColor=none;" value="CompletedAt : DATETIME" vertex="1">
+          <mxGeometry height="26" width="390" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="89" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="14" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="360" />
+              <mxPoint x="230" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="90" edge="1" parent="1" source="9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="14" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="390" />
+              <mxPoint x="430" y="390" />
+              <mxPoint x="430" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91" edge="1" parent="1" source="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="28" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="650" />
+              <mxPoint x="470" y="650" />
+              <mxPoint x="470" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="92" edge="1" parent="1" source="23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="28" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="720" />
+              <mxPoint x="650" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="93" edge="1" parent="1" source="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="38" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="700" />
+              <mxPoint x="860" y="700" />
+              <mxPoint x="860" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="94" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="38" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="720" />
+              <mxPoint x="1050" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="95" edge="1" parent="1" source="53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="59" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1490" y="720" />
+              <mxPoint x="1490" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="96" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="59" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="650" />
+              <mxPoint x="1280" y="650" />
+              <mxPoint x="1280" y="880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="97" edge="1" parent="1" source="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.002;entryY=0.371;entryDx=0;entryDy=0;entryPerimeter=0;" target="48" value="1 → many">
+          <mxGeometry relative="1" x="0.0168" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="601" />
+              <mxPoint x="440" y="410" />
+              <mxPoint x="1190" y="410" />
+              <mxPoint x="1190" y="241.6" />
+            </Array>
+            <mxPoint x="420" y="601" as="sourcePoint" />
+            <mxPoint x="1330" y="241" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="98" edge="1" parent="1" source="53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="44" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1490" y="450" />
+              <mxPoint x="1490" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99" edge="1" parent="1" source="53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="66" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1690" y="620" />
+              <mxPoint x="1750" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="100" edge="1" parent="1" source="66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="73" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1980" y="720" />
+              <mxPoint x="1980" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="101" edge="1" parent="1" source="33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="73" value="1 → many">
+          <mxGeometry relative="1" x="-0.0329" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="580" />
+              <mxPoint x="1210" y="760" />
+              <mxPoint x="1740" y="760" />
+              <mxPoint x="1740" y="921" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="102" edge="1" parent="1" source="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="82" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="1120" />
+              <mxPoint x="1700" y="1120" />
+              <mxPoint x="1700" y="1270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="103" edge="1" parent="1" source="73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;fontSize=11;labelBackgroundColor=#ffffff;" target="82" value="1 → many">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1980" y="1080" />
+              <mxPoint x="1980" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="104" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=15;fontSize=12;spacing=10;rounded=1;" value="&lt;b&gt;Important design note&lt;/b&gt;&lt;br&gt;The app does not need a separate SkillGap table. A user&#39;s missing skills can be calculated by comparing &lt;b&gt;UserSkill&lt;/b&gt; with &lt;b&gt;CareerSkill&lt;/b&gt;. This avoids storing duplicate information." vertex="1">
+          <mxGeometry height="130" width="820" x="80" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1.5;align=left;verticalAlign=top;spacing=10;fontSize=12;" value="&lt;b&gt;Main relationship summary&lt;/b&gt;&lt;br&gt;• EducationLevel 1 → many UserProfile&lt;br&gt;• Major 1 → many UserProfile&lt;br&gt;• UserProfile many ↔ many Interest through UserInterest&lt;br&gt;• UserProfile many ↔ many Skill through UserSkill&lt;br&gt;• Career many ↔ many Skill through CareerSkill&lt;br&gt;• UserProfile 1 → many CareerRecommendation&lt;br&gt;• Career 1 → many CareerRecommendation&lt;br&gt;• Career 1 → many LearningRoadmap&lt;br&gt;• LearningRoadmap 1 → many RoadmapStep&lt;br&gt;• UserProfile many ↔ many RoadmapStep through UserRoadmapProgress" vertex="1">
+          <mxGeometry height="260" width="650" x="920" y="1180" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

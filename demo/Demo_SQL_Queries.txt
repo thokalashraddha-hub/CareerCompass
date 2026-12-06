@@ -1,0 +1,14 @@
+USE shraddhacareercompassdb;
+SHOW TABLES;
+SELECT * FROM UserRoadmapProgress WHERE UserID = 1 AND StepID = 801;
+-- Replace 6 with the actual demo user ID.
+SET @demo_user = 6;
+SELECT * FROM UserProfile WHERE UserID = @demo_user;
+SELECT * FROM UserInterest WHERE UserID = @demo_user;
+SELECT * FROM UserSkill WHERE UserID = @demo_user;
+DESCRIBE UserProfile;
+SELECT TABLE_NAME, COLUMN_NAME, CONSTRAINT_NAME
+FROM information_schema.KEY_COLUMN_USAGE
+WHERE REFERENCED_TABLE_SCHEMA = 'shraddhacareercompassdb'
+AND LOWER(REFERENCED_TABLE_NAME) = 'userprofile'
+AND REFERENCED_COLUMN_NAME = 'UserID';
